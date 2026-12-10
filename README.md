@@ -222,35 +222,35 @@ Shopper-Spectrum/
 
 └── src/
 
-&#x20;   ├── data_preprocessing.py
+    ├── data_preprocessing.py
 
-&#x20;   ├── eda.py
+    ├── eda.py
 
-&#x20;   ├── rfm_analysis.py
+    ├── rfm_analysis.py
 
-&#x20;   ├── clustering.py
+    ├── clustering.py
 
-&#x20;   ├── compare_clusters.py
+    ├── compare_clusters.py
 
-&#x20;   ├── train_final_model.py
+    ├── train_final_model.py
 
-&#x20;   ├── recommendation.py
+    ├── recommendation.py
 
-&#x20;   ├── recommend_products.py
+    ├── recommend_products.py
 
-&#x20;   ├── hybrid_recommendation.py
+    ├── hybrid_recommendation.py
 
-&#x20;   ├── tune_hybrid_weights.py
+    ├── tune_hybrid_weights.py
 
-&#x20;   ├── evaluate_final_recommendations.py
+    ├── evaluate_final_recommendations.py
 
-&#x20;   ├── evaluate_hybrid.py
+    ├── evaluate_hybrid.py
 
-&#x20;   ├── evaluate_popularity_baseline.py
+    ├── evaluate_popularity_baseline.py
 
-&#x20;   ├── evaluate_recommendations.py
+    ├── evaluate_recommendations.py
 
-&#x20;   └── test_recommendations.py
+    └── test_recommendations.py
 
 ```
 
@@ -266,7 +266,7 @@ Shopper-Spectrum/
 
 ```bash
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rahulg2527-source/Shopper-Spectrum.git
 
 cd Shopper-Spectrum
 
@@ -296,7 +296,7 @@ Windows PowerShell:
 
 ```powershell
 
-.venv\\Scripts\\Activate.ps1
+.venv\Scripts\Activate.ps1
 
 ```
 
@@ -437,5 +437,6 @@ Open the local URL displayed in your terminal.
 - GitHub: https://github.com/rahulg2527
 
 - LinkedIn: https://linkedin.com/in/rahul-gupta-65a763220
+
 
 
