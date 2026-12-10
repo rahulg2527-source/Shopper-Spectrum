@@ -23,9 +23,8 @@ Thumbs.db
 # Logs
 *.log
 
-# Raw and processed datasets
-data/raw/
-data/processed/
+# Raw datasets
+data/raw//
 
 # Backup files
 app_backup.py
